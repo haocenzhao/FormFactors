@@ -336,3 +336,8 @@ latest Apr2026 fit products for later density analysis
 - `ff_three_sets/SBSresult_Apr2026/proton/SBS_fit_Gp_t0fix7.dat` 和 `ff_three_sets/SBSresult_Apr2026/neutron/out_world_sumrules_leastsq_Q21000_z11_gb5_t0fix7_GEn_SBS.dat` 是最新 Apr2026 拟合结果的 lookup table，后续密度分析会继续使用。
 
   
+
+## 本地工作区整理说明
+
+本仓库继续保存SBS代码，GitHub中的四个主要目录结构不变。最初的PRad+SBS附加版本保留为 `final_fit_proton_PRadSBS/` 和 `plot_SBS_PRad/`，代码目录名去掉日期。历史拟合结果目录保留原名，以兼容现有脚本。
+PRad+Tritium独立工程、org原始代码和测试均在本仓库之外，分别为同级 `../PRad_Tritium/`、`../org/`、`../tests/`。

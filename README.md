@@ -332,3 +332,9 @@ Some scripts read data files through relative paths, so it is recommended to run
 - Do not casually delete historical output directories. Directories such as `mar30_*`, `may23_*`, `jun14_*`, `oct03_*`, and `Apr2026_*` record results with different dates, datasets, `kmax`, `t0`, constraints, and systematic-uncertainty treatments.
 - Do not casually overwrite existing `.dat` files. The main fitting scripts write output in overwrite mode, so rerunning with the same file name will replace old results.
 - `ff_three_sets/SBSresult_Apr2026/proton/SBS_fit_Gp_t0fix7.dat` and `ff_three_sets/SBSresult_Apr2026/neutron/out_world_sumrules_leastsq_Q21000_z11_gb5_t0fix7_GEn_SBS.dat` are lookup tables for the latest Apr2026 fit results and will be used in later density analysis.
+
+## Local workspace organization
+
+This repository remains the SBS codebase with the GitHub directory structure unchanged.
+The optional original PRad+SBS programs are retained in `final_fit_proton_PRadSBS/` and `plot_SBS_PRad/` with undated code-directory names. Historical fit/result directory names are retained for compatibility.
+The separate PRad+Tritium project, original-code archive, and tests live outside this Git repository as sibling directories `../PRad_Tritium/`, `../org/`, and `../tests/`.
