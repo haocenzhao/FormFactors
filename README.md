@@ -1,4 +1,4 @@
-# FormFactors
+# FormFactors_SBS_Projection
 
 This repository is used for global fits, uncertainty estimates, result organization, and post-processing plots for nucleon electromagnetic form factors. The current code mainly focuses on the proton and neutron Sachs form factors:
 
